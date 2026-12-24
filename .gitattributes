@@ -3,6 +3,11 @@
 # .txt files should have Windows Line Endings - GBC code *requires* Windows endings.
 *.txt text eol=crlf
 
+# entrypoint.sh was borked
+mail/entrypoint.sh text eol=lf
+app/docker_entry.sh text eol=lf
+docker-dns-entry.sh text eol=lf
+
 # binary files
 *.bin binary
 *.cgb binary
